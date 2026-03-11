@@ -1,0 +1,4 @@
+Model,F1 Score
+Random Forest,0.8601
+Gradient Boosting,0.2422
+Logistic Regression,0.2341

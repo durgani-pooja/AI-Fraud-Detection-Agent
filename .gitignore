@@ -1,0 +1,5 @@
+﻿dashboard/dataset/creditcard.csv
+data/
+model/fraud_model.pkl
+__pycache__/
+*.pyc
